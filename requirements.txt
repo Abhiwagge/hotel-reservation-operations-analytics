@@ -1,0 +1,2 @@
+# The SQL queries run in MySQL 8 - no Python driver needed
+# mysql-connector-python>=8.0
