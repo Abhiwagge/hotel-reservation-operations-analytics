@@ -118,3 +118,19 @@ MIT - see `LICENSE`.
 
 Hyderabad, Telangana, India  |  +91 6363686757  |  abhishekwagge6363@gmail.com  |  linkedin.com/in/abhishekwagge  |  github.com/abhiwagge  
 Hyderabad, Telangana, India
+
+
+---
+
+## Key Insights
+
+The analysis measures these KPIs:
+
+| KPI | Value |
+| --- | --- |
+| Bookings | |
+| Cancellations | |
+| Guests | |
+| Occupancy | |
+
+The values are produced by the run and are not hard-coded in this repository.
