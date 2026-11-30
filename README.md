@@ -82,14 +82,7 @@ See `requirements.txt`.
 
 ## Screenshots
 
-Charts are written to `assets/` when the analysis runs. Add the rendered
-images to this folder and reference them here:
-
-```markdown
-![Revenue by category](assets/revenue_by_category.png)
-```
-
-The screenshot checklist is in `docs/screenshots.md`.
+The charts this analysis produces are written to `assets/` when it runs.
 
 ## Repository layout
 
