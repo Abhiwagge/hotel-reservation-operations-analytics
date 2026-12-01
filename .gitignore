@@ -1,10 +1,22 @@
+# Python
 __pycache__/
 *.py[cod]
-.ipynb_checkpoints/
+*.egg-info/
 .venv/
 venv/
 .env
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# OS
 .DS_Store
-data/*.csv
-data/*.xlsx
-data/*.parquet
+Thumbs.db
+
+# Local data and exports
+*.log
+*.tmp
+output/
+exports/

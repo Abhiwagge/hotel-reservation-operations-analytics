@@ -1,2 +1,8 @@
-# The SQL queries run in MySQL 8 - no Python driver needed
-# mysql-connector-python>=8.0
+# The two helper scripts in src/ use only the standard library.
+# matplotlib and numpy are needed only to redraw the charts in docs/charts/.
+#
+#     pip install -r requirements.txt
+#     python src/plot_analysis.py
+
+numpy>=1.24
+matplotlib>=3.7
